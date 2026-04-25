@@ -5,6 +5,8 @@ import Recipies from "../pages/Recipies";
 import About from "../pages/About";
 import Create from "../pages/Create";
 import SingleRecipie from "../pages/SingleRecipie";
+import NotFound from "../pages/NotFound";
+import Favourite from "../pages/Favourite";
 
 const MainRoutes = () => {
   return (
@@ -14,6 +16,8 @@ const MainRoutes = () => {
       <Route path="/recipies/detail/:id" element={<SingleRecipie />} />
       <Route path="/about" element={<About />} />
       <Route path="/create-recipie" element={<Create />} />
+      <Route path="/favourites" element={<Favourite />} />
+      <Route path="*" element={<NotFound />} />
     </Routes>
   );
 };

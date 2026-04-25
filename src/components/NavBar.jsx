@@ -44,6 +44,16 @@ const NavBar = () => {
       >
         Create
       </NavLink>
+      <NavLink
+        to="/favourites"
+        className={({ isActive }) =>
+          isActive
+            ? "text-white font-semibold px-4 py-2 bg-gray-600 rounded-full"
+            : "text-black"
+        }
+      >
+        Favourites
+      </NavLink>
     </nav>
   );
 };

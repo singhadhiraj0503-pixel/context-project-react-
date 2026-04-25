@@ -9,7 +9,11 @@ const Recipies = () => {
     <RecipieCard recipie={recipie} key={recipie.id} />
   ));
 
-  return <div className="flex gap-5 flex-wrap">{render}</div>;
+  return (
+    <div className="flex gap-5 flex-wrap">
+      {data.length > 0 ? render : "No recipie found"}
+    </div>
+  );
 };
 
 export default Recipies;

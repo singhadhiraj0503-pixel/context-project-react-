@@ -14,7 +14,11 @@ const Create = () => {
     recipie.id = nanoid();
     // console.log(recipie);
 
-    setdata([...data, recipie]);
+    const copyData = [...data];
+    copyData.push(recipie);
+    setdata(copyData);
+    localStorage.setItem("recipies", JSON.stringify(copyData));
+    // setdata([...data, recipie]);
     toast.success("Recipie Added");
     reset();
     navigate("/recipies");
